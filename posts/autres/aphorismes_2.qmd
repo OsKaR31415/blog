@@ -1,6 +1,6 @@
 ---
 title: "Aphorismes et textes courts — hiver 2026"
-date: 2025-10
+date: 2026-11-29
 categories: [ aphorisme, réflexion ]
 ---
 
